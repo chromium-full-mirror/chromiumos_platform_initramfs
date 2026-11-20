@@ -30,7 +30,6 @@ export MINIOS_BIN_DEPS = \
 	/sbin/dhclient \
 	/sbin/dhclient-script \
 	/sbin/dhcpcd \
-	/sbin/dhcpcd7 \
 	/sbin/init \
 	/sbin/initctl \
 	/sbin/iptables \
